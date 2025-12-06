@@ -8,7 +8,7 @@ securely and efficiently.
 
   Category                  Link
   ------------------------- -------------------------------------
-  **GitHub Repository**     \[Your GitHub Repo Link\]
+  **GitHub Repository**     https://github.com/Niloynh/B6A2
   **Live Deployment URL**   https://b6-assignment-2.vercel.app/
 
 ## ✨ Key Features
