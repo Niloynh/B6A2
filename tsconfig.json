@@ -1,0 +1,38 @@
+
+{
+  "compilerOptions": {
+    "target": "es2016",
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "esModuleInterop": true,
+
+    // Environment Settings 
+    "module": "nodenext", 
+    
+    "moduleResolution": "nodenext", 
+    "lib": ["esnext"], 
+    "types": ["node"], 
+    
+    // // Other Outputs
+    // "sourceMap": true,
+    // "declaration": true,
+    // "declarationMap": true,
+
+    // Strictness & Typechecking (Good Practices)
+    "strict": true,
+    "isolatedModules": true, 
+    "noUncheckedSideEffectImports": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    // Module Detection & Overrides
+    "skipLibCheck": true,
+    "moduleDetection": "force", 
+    "verbatimModuleSyntax": false, 
+                                  
+                                  
+    "jsx": "react-jsx", 
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules"]
+}
